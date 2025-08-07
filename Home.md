@@ -12,11 +12,11 @@ The MRS package provides a robust and modular machine learning framework for gen
 Originally developed to prioritize metabolism-related genes in *Plasmodium falciparum*, MRS implements a semi-supervised learning pipeline centered around the Spy PU-learning strategy. This approach identifies reliable negative samples from unlabeled data, enabling accurate classifier training without known negatives.
 
 The full MRS pipeline consists of:  
-(1) tuning Spy PU-learning parameters,  
-(2) identifying reliable negatives using the Spy strategy,  
-(3) comparing ten classification models to select the optimal one,  
-(4) optionally conducting feature selection via ablation study, and  
-(5) training the final model on selected features.
+1. Tune the parameters for Spy PU-learning to control the selection of reliable negatives.
+2. Identify reliable negative samples from unlabeled genes using the Spy strategy.
+3. Compare ten classification models to select the best-performing one based on cross-validation.
+4. Optionally perform feature selection using an ablation study to retain informative features.
+5. Train the final classification model on the selected feature set and evaluate its performance.
 
 While designed for gene prioritization tasks, MRS is broadly applicable to other binary classification problems where only positive labels are available. It is particularly suitable for biological, clinical, and high-throughput screening scenarios involving semi-supervised data constraints.
 
