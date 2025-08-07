@@ -4,7 +4,7 @@ MRS (**M**etabolism-**R**elated **S**core) is an R package designed for gene pri
 
 Some jargons  
 * PU learning: Positive-unlabeled learning is a machine learning framework for binary classification using only positive and unlabeled data. MRS adopts a Spy-based mehtod, which injects a small fraction of positive samples into the unlabeled set ("spies") to estimate the class prior and identify reliable negatives.  
-* Ablation: A technique to evaluate feature importance by systematically removing features.
+* Ablation-based feature selection: A technique to evaluate feature importance by systematically removing features.
 
 ## General introduction  
 The MRS package provides a robust and modular machine learning framework for gene classification in datasets containing only positive samples. It is built upon the well-established [caret](https://github.com/topepo/caret) infrastructure, enabling flexible modeling, cross-validation, and performance evaluation. 
