@@ -24,4 +24,4 @@ While designed for gene prioritization tasks, MRS is broadly applicable to other
 * [MRS toy example (simulated dataset)](MRS-toy-example-(simulated-dataset))
 
 ## Questions  
-Visit [issues](https://github.com/YourUsername/MRS/issues) or contact [@yang-qingxin](https://github.com/yang-qingxin) regarding issues.
+Visit [issues](https://github.com/LuChenLab/Malarialipidmetabolism/issues) or contact [@yang-qingxin](https://github.com/yang-qingxin) regarding issues.
