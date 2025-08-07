@@ -7,7 +7,18 @@ Some jargons
 * Ablation: A technique to evaluate feature importance by systematically removing features.
 
 ## General introduction  
-MRS applies a PU-learning pipeline to estimate reliable negative samples from a set of known positive genes. The $i$ th classification model is evaluated using metrics including AUROC, AUPRC, F1, and MCC. Users can choose from multiple models (XGBoost, Random Forest, SVM, etc.) and optionally perform feature ablation. The final model is fine-tuned and visualized using ROC and PR curves. The pipeline is modular, reproducible, and tailored for gene prioritization tasks under limited positive labels.
+The MRS package provides a robust and modular machine learning framework for gene classification in datasets containing only positive samples. It is built upon the well-established [caret](https://github.com/topepo/caret) infrastructure, enabling flexible modeling, cross-validation, and performance evaluation. 
+
+Originally developed to prioritize metabolism-related genes in *Plasmodium falciparum*, MRS implements a semi-supervised learning pipeline centered around the Spy PU-learning strategy. This approach identifies reliable negative samples from unlabeled data, enabling accurate classifier training without known negatives.
+
+The full MRS pipeline consists of:  
+(1) tuning Spy PU-learning parameters,  
+(2) identifying reliable negatives using the Spy strategy,  
+(3) comparing ten classification models to select the optimal one,  
+(4) optionally conducting feature selection via ablation study, and  
+(5) training the final model on selected features.
+
+While designed for gene prioritization tasks, MRS is broadly applicable to other binary classification problems where only positive labels are available. It is particularly suitable for biological, clinical, and high-throughput screening scenarios involving semi-supervised data constraints.
 
 ## Examples  
 * [MRS toy example (simulated dataset)](MRS-toy-example-(simulated-dataset))
