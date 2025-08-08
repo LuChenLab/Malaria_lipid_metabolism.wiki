@@ -21,7 +21,7 @@ The full MRS pipeline consists of:
 While designed for gene prioritization tasks, MRS is broadly applicable to other binary classification problems where only positive labels are available. It is particularly suitable for biological, clinical, and high-throughput screening scenarios involving semi-supervised data constraints.
 
 ## Examples  
-* [MRS example on *Plasmodium falciparum* data]()
+* [MRS example on *Plasmodium falciparum* data](https://github.com/LuChenLab/Malarialipidmetabolism/blob/main/MRS_Package/Tutorial.md)
 
 ## Questions  
 Visit [issues](https://github.com/LuChenLab/Malarialipidmetabolism/issues) or contact [@yang-qingxin](https://github.com/yang-qingxin) regarding issues.
