@@ -12,13 +12,13 @@ The MRS package provides a robust machine learning framework for gene classifica
 Originally developed to prioritize metabolism-related genes in *Plasmodium falciparum*, MRS implements a semi-supervised learning pipeline centered around the Spy PU-learning strategy. This approach identifies reliable negative samples from unlabeled data, enabling accurate classifier training without known negatives.
 
 The MRS 2.0.0 pipeline is leakage-safe by design — the train/test split is locked first and the test partition is never touched during model development:  
-1. Stratified 70/30 train/test split locked first (internal default seed).
+1. Stratified 70/30 train/test split locked first.
 2. Global-median imputation of missing feature values.
 3. Spy-based PU learning (with inner grid search over spy ratio and threshold) to identify reliable negatives from the unlabeled genes, fitted on the training partition only.
 4. Ablation-first feature selection with base XGBoost (feature importance → top-K subsets scored by 10-fold CV → best K).
 5. Full XGBoost hyperparameter tuning on the selected features, followed by candidate scoring and ranking.
 
-In the reference example bundled with the package (K4C3_GO: 24 positive genes, 177 conserved candidates, package default seed), the pipeline selects K = 15 features and recovers the target gene **CAP (PF3D7_1368000)** at **rank 6** in the reference environment (R 4.0.2, caret 6.0-90).
+In our study, MRS was applied to explore lipid metabolism-related genes and successfully identified a candidate gene, **CAP** (gene ID anonymized pending publication).
 
 While designed for gene prioritization tasks, MRS is broadly applicable to other binary classification problems where only positive labels are available. It is particularly suitable for biological, clinical, and high-throughput screening scenarios involving semi-supervised data constraints.
 
